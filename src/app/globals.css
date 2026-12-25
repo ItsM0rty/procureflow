@@ -1,0 +1,74 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: var(--font-archivo), ui-sans-serif, system-ui, sans-serif;
+  --font-paper: var(--font-courier), "Courier New", monospace;
+
+  /* Petrol carries the brand. Canary means "as quoted". Coral means "this is the problem". */
+  --color-ink: #0c2529;
+  --color-body: #48646a;
+  --color-petrol: #07424a;
+  --color-deep: #053338;
+  --color-line: #d5e1e2;
+  --color-wash: #edf4f4;
+  --color-canary: #ffd84d;
+  --color-coral: #ff8a6b;
+  --color-flag: #b93815;
+  --color-flag-wash: #fdeee9;
+  --color-pass: #136b57;
+}
+
+@layer base {
+  html {
+    color-scheme: light;
+    scroll-padding-bottom: 6rem;
+    -webkit-tap-highlight-color: transparent;
+  }
+  body {
+    background: #fff;
+    color: var(--color-ink);
+    -webkit-font-smoothing: antialiased;
+  }
+  button {
+    touch-action: manipulation;
+  }
+  button:not(:disabled) {
+    cursor: pointer;
+  }
+  :focus-visible {
+    outline: 3px solid var(--color-ink);
+    outline-offset: 2px;
+  }
+  .on-petrol :focus-visible {
+    outline-color: #fff;
+  }
+}
+
+/* Archivo's wide cut, for headlines and figures only. */
+@utility wide {
+  font-stretch: 120%;
+  letter-spacing: -0.02em;
+}
+
+/* The selected quote is drawn like a highlighter stroke across the paper. */
+@utility marker {
+  color: inherit;
+  background: linear-gradient(var(--color-canary), var(--color-canary)) no-repeat 0 0 / 100% 100%;
+  box-shadow: 0 0 0 3px var(--color-canary);
+  animation: stroke 260ms ease-out;
+}
+@keyframes stroke {
+  from {
+    background-size: 0% 100%;
+    box-shadow: 0 0 0 3px transparent;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  ::before,
+  ::after {
+    animation: none !important;
+    transition: none !important;
+  }
+}

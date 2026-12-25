@@ -1,0 +1,86 @@
+{
+  "strict": [
+    {
+      "run": 1,
+      "price": "FLAG"
+    },
+    {
+      "run": 2,
+      "price": "FLAG"
+    },
+    {
+      "run": 3,
+      "price": "FLAG"
+    },
+    {
+      "run": 4,
+      "price": "FLAG"
+    },
+    {
+      "run": 5,
+      "price": "FLAG"
+    },
+    {
+      "run": 6,
+      "price": "FLAG"
+    },
+    {
+      "run": 7,
+      "price": "FLAG"
+    },
+    {
+      "run": 8,
+      "price": "FLAG"
+    },
+    {
+      "run": 9,
+      "price": "FLAG"
+    },
+    {
+      "run": 10,
+      "price": "FLAG"
+    }
+  ],
+  "naive": [
+    {
+      "run": 1,
+      "price": "PASS"
+    },
+    {
+      "run": 2,
+      "price": "FLAG"
+    },
+    {
+      "run": 3,
+      "price": "FLAG"
+    },
+    {
+      "run": 4,
+      "price": "PASS"
+    },
+    {
+      "run": 5,
+      "price": "PASS"
+    },
+    {
+      "run": 6,
+      "price": "PASS"
+    },
+    {
+      "run": 7,
+      "price": "FLAG"
+    },
+    {
+      "run": 8,
+      "price": "FLAG"
+    },
+    {
+      "run": 9,
+      "price": "FLAG"
+    },
+    {
+      "run": 10,
+      "price": "FLAG"
+    }
+  ]
+}
